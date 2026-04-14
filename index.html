@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>final</title>
+    <link rel="stylesheet" href="./css/globle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<body>
+    
+    </section>
+     <!-- header-strat -->
+     <header id="header">
+     <nav class="navbar">
+        <a href="#home"><img src="./img/logo.svg" alt="logo-img" class="logo"></a>
+        <ul>
+            <li><a href="#home">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#service">service</a></li>
+            <li><a href="">portfolio</a></li>
+            <li><a href="#">testmonial</a></li>
+            <li><a href="#">blog</a></li>
+            <li><a href="#contact">contact</a></li>
+            <li><a href="#" id="btn-first">copmonents</a></li>
+        </ul>
+
+ </nav>
+     </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="greeting">hello, I'm</p>
+            <h1>James Smith</h1>
+            <p class="job-title">UI/UX Designer</p>
+            
+            <div class="cta-buttons">
+                <button class="btn-primary">HIRE ME</button>
+                <button class="btn-secondary">DOWNLOAD CV</button>
+            </div>
+          
+
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-google-plus-g"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="./img/man.svg" alt="صوره" class="transition-pic">
+        </div>
+
+        <div class="stats-card">
+            <div class="stat-item">
+                <h3>126</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item">
+                <h3>457</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item">
+                <h3>772</h3>
+                <p>Happy Clients</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+    <div class="container">
+        <div class="about-image">
+            <img src="./img/avatar.jpg" alt="James Smith Profile">
+        </div>
+
+        <div class="about-content">
+            <h2>James Smith</h2>
+            <p class="subtitle">UI/UX Designer</p>
+            
+            <div class="description">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Provident, pariatur, aperiam aut autem voluptas odit. Odio ducimus delectus totam sed aliquam sequi praesentium mollitia, illum repudiandae quidem quod, magni magnam.</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Provident, pariatur, aperiam aut autem voluptas odit. Odio ducimus delectus totam sed aliquam sequi praesentium mollitia, illum repudiandae quidem quod, magni magnam.</p>
+            </div>
+
+            <button class="btn-download">DOWNLOAD CV</button>
+        </div>
+    </div>
+</section>
+<button onclick="topFunction()" id="myBtn" title="الذهاب للأعلى">Top ↑</button>
+<script>// الحصول على الزر
+let mybutton = document.getElementById("myBtn");
+
+// عندما يقوم المستخدم بالتمرير للأسفل بمسافة 20px يظهر الزر
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+  if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    mybutton.style.display = "block";
+  } else {
+    mybutton.style.display = "none";
+  }
+}
+
+// عند الضغط على الزر، يتم الصعود للأعلى
+function topFunction() {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth' // لجعل الصعود انسيابياً وليس مفاجئاً
+  });
+}</script>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

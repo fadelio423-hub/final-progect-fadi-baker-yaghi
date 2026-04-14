@@ -1,0 +1,260 @@
+:root {
+  --primaryColor: #ff5c31;
+  --primaryLight80Color: rgba(255, 120, 87, 0.8);
+  --darkColor: #495057;;
+  --blockColor: rgb(0, 0, 0);
+  --block75Color: rgba(0, 0, 0, 0.75);
+  --block50Color: rgba(0, 0, 0, 0.5);
+  --block15Color: rgba(0, 0, 0, 0.15);
+  --whiteColor: #ffffff;
+}
+
+ul{
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+}
+/* utiliti class */
+.container{
+    max-width: 1200px;
+    margin: auto;
+    
+}
+
+  
+/* header start */
+header{
+    position: fixed;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    border-bottom: 1px solid #ccc; 
+
+}
+header .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    height: 90px;
+
+}
+header .navbar .logo{
+    width: 300px;
+  
+}
+header .navbar ul {
+    display: flex;
+}
+header .navbar ul li a {
+   color:darkgray ;
+    font-size: 18px;
+    margin: 0 20px;
+    font: weight 500px;
+    transition: all 0.1s ease;
+
+}
+.logo{
+  width: 20px;
+  height: 50px;
+}
+
+header .navbar ul li a:hover{
+    color:var(--primaryColor);
+    transition: 0.7s;
+    
+}
+
+#btn-first{
+  background: var(--primaryColor);
+}
+#btn-first {
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 10%;
+    height: 80vh;
+    position: relative;
+    pointer-events: none;
+
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    color: #333;
+    margin: 10px 0;
+}
+
+.greeting { color: #777; font-size: 1.2rem; }
+.job-title { color: #555; margin-bottom: 30px; }
+
+/* Buttons */
+.btn-primary {
+    background:var(--primaryColor);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background: #444;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Stats Card */
+.stats-card {
+position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    display: flex;
+    padding: 30px 50px;
+    border-radius: 100px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    width: 60%;
+    justify-content: space-around;
+    z-index: 50;
+}
+
+.stat-item h3 { font-size: 1.8rem; color: #333; }
+.stat-item p { color: #777; font-size: 0.9rem; }
+.pic-sec-2{
+  width: 200px;
+  height: 200px;
+}
+/* new */
+
+
+/* About */
+.about-section {
+    
+    padding: 100px 10%;
+    color: #333;
+}
+
+.about-section .container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+
+     /* space between pic and text*/
+}
+.hero-image:hover{
+  color: var(--primaryColor);
+  background: var(--primaryColor);
+}
+
+
+.about-image {
+    flex: 1;
+}
+
+
+.about-image img {
+    width: 50%;
+    max-width: 400px;
+    border: 8px solid rgba(255, 255, 255, 0.2); /* إطار شفاف خفيف */
+    border-radius: 5px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.about-content {
+    flex: 1.5;
+}
+
+.about-content h2 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.about-content .subtitle {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.about-content .description {
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+
+.btn-download {
+    background-color: #b37459; 
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.btn-download:hover {
+    background-color: #965a42;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* responsive*/
+@media (max-width: 768px) {
+    .about-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .about-image img {
+        max-width: 300px;
+    }
+}
+#myBtn {
+  display: none; /* مخفي بشكل افتراضي */
+  position: fixed; /* يبقى في مكانه عند التمرير */
+  bottom: 20px; /* المسافة من الأسفل */
+  right: 30px; /* المسافة من اليمين */
+  z-index: 99; /* يظهر فوق باقي العناصر */
+  border: none;
+  outline: none;
+  background-color: #555; /* لون الزر */
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+#myBtn:hover {
+  background-color: var(--primaryColor); /* يتغير اللون عند تمرير الماوس */
+  color:var(--primaryLight80Color) ;
+}
+
+
